@@ -21,12 +21,12 @@ class Character {
     circle(
       this.xpos + this.width * 0.32,
       this.ypos + this.height * 0.42,
-      this.width * 0.14
+      this.width * 0.14,
     ); //left eye
     circle(
       this.xpos + this.width * 0.68,
       this.ypos + this.height * 0.42,
-      this.width * 0.14
+      this.width * 0.14,
     ); // right eye
 
     // smily mouth
@@ -39,7 +39,7 @@ class Character {
       this.width * 0.24,
       this.height * 0.18,
       0.15 * PI,
-      0.85 * PI
+      0.85 * PI,
       // comma used to separate arguments
     );
   }
