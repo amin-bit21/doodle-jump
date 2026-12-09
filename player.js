@@ -1,6 +1,6 @@
 class Character {
   constructor(x, y, width, height) {
-    this.xpos = x;
+    this.xpos = x; //it assign the parameter value as a permenent property of this specific object, removing it wont allow us to store it as a property therefore we wont be able to use it throw the next lines(reference error)
     this.ypos = y;
     this.width = width;
     this.height = height;
@@ -40,7 +40,7 @@ class Character {
       this.height * 0.18,
       0.15 * PI,
       0.85 * PI
-      // comma used to separate arguments
+      
     );
   }
   move() {

@@ -23,7 +23,7 @@ function draw() {
     textSize(18);
     text("Start", 250, 250);
     //text() draws visible label text on the canvas, whereas console.log() only prints to the developer console.
-    return;
+    return; // return prevent the game from running before i click 
   }
 
   player.move();
