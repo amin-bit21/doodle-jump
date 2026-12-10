@@ -50,8 +50,8 @@ function draw() {
       }
     }
   }
-  //collosion detect, bottom of player collision to the platform
-  //player collides? continue jumping, changeable later when jumpings manual
+  //collision detect, bottom of player collision to the platform
+  //player collides? continue jumping, changeable later if jumpings manual
 
   if (player.ypos + player.height >= height) {
     player.ypos = height - player.height;
@@ -82,7 +82,7 @@ const PLATFORM_HEIGHT = 12;
 
 function generatePlatformtest(count = 3) {
   platforms = [];
-  //ammount of platform, changeable
+  //amount of platform, changeable
 
   let previous = {
     x: 200,
