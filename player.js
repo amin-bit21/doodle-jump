@@ -6,12 +6,12 @@ class Character {
     this.height = height;
   }
   draw() {
-    // Yellow/green squared body with bright color
+    // Yellow bright color
     fill(255, 200, 66);
     stroke(0);
     strokeWeight(3);
     rect(this.xpos, this.ypos, this.width, this.height, 8);
-    // 8 is the corner radius to make it bit rounded
+    
 
     // black rounded eyes
     fill("black");
@@ -35,20 +35,20 @@ class Character {
     strokeWeight(2);
     arc(
       this.xpos + this.width * 0.5,
-      this.ypos + this.height * 0.58,
+      this.ypos + this.height * 0.58, // Places mouth 58% down the character's height
       this.width * 0.24,
-      this.height * 0.18,
+      this.height * 0.18, // Arc box height (18% of character height)
       0.15 * PI,
       0.85 * PI,
-      // comma used to separate arguments
+    
     );
   }
-  move() {
+  move() {      // vy :velocity
     if (this.vy === undefined) {
-      this.vy = 0;
+      this.vy = 0; // ensuring the character start from a speed of 0
     }
-    //0.4  is the strength of gravity check if it
-    // needs adjustment later // this.vy makes it bounce again
+    //0.4  is the gravitational pull
+    // this.vy makes the charcater bounce again
     this.vy = this.vy + 0.4;
     this.ypos = this.ypos + this.vy;
 
@@ -56,7 +56,7 @@ class Character {
     // LEFT_ARROW = p5.js constant for the left arrow key
 
     if (keyIsDown(LEFT_ARROW)) {
-      this.xpos = this.xpos - 5;
+      this.xpos = this.xpos - 5; // removing this.xpos will make the character teleport to the left.
     }
     if (keyIsDown(RIGHT_ARROW)) {
       this.xpos = this.xpos + 5;
